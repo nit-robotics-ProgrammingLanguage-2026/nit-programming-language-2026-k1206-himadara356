@@ -39,11 +39,11 @@ int main(void)
     scanf("%d",&target);
          int amari = target%10;
          int idx = -1;
-         int probes = 0;
+         int probes = 1;
               if(table[amari] == target)
               {
                  idx = amari ;
-                 probes = probes + 1;
+              
               }
               else
               {
