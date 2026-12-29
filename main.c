@@ -61,7 +61,7 @@ int main(void)
                        {
                            idx = amari;
                        }
-    printf("idx=%d\nprobes=%d",idx,probes)
+    printf("idx=%d\nprobes=%d",idx,probes);
 
     return 0;
 }
