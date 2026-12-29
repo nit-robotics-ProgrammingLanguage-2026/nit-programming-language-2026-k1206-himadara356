@@ -43,7 +43,7 @@ int main(void)
               if(table[amari] == target)
               {
                  idx = amari ;
-              probes = probes + 1;
+                 probes = probes + 1;
               }
               else
               {
@@ -62,7 +62,7 @@ int main(void)
                        {
                            idx = amari;
                        }
-    printf("idx=%d\nprobes=%d",idx,probes);
+    printf("idx=%d probes=%d",idx,probes);
 
     return 0;
 }
