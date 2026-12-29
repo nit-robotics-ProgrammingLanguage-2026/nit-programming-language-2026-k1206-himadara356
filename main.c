@@ -53,6 +53,7 @@ int main(void)
                          probes = probes + 1; 
                        if(table[amari] == target)
                        {
+                           probes = probes + 1;
                             break;
                        }
                    }
